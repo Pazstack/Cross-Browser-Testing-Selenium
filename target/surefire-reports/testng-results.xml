@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-02T02:35:47 CLT" name="CrossBrowserSuite" finished-at="2025-08-02T02:35:53 CLT" duration-ms="6093">
+    <groups>
+    </groups>
+    <test started-at="2025-08-02T02:35:47 CLT" name="FirefoxTest" finished-at="2025-08-02T02:35:53 CLT" duration-ms="6093">
+      <class name="com.pazstack.CrossBrowserTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.pazstack.CrossBrowserTest@3daa422a]" started-at="2025-08-02T02:35:47 CLT" name="setupReport" finished-at="2025-08-02T02:35:47 CLT" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method signature="testChrome()[pri:0, instance:com.pazstack.CrossBrowserTest@3daa422a]" started-at="2025-08-02T02:35:47 CLT" name="testChrome" finished-at="2025-08-02T02:35:53 CLT" duration-ms="5371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChrome -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:com.pazstack.CrossBrowserTest@3daa422a]" started-at="2025-08-02T02:35:53 CLT" name="tearDownReport" finished-at="2025-08-02T02:35:53 CLT" duration-ms="527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- com.pazstack.CrossBrowserTest -->
+    </test> <!-- FirefoxTest -->
+    <test started-at="2025-08-02T02:35:47 CLT" name="ChromeTest" finished-at="2025-08-02T02:35:53 CLT" duration-ms="6093">
+      <class name="com.pazstack.CrossBrowserTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.pazstack.CrossBrowserTest@70e8f8e]" started-at="2025-08-02T02:35:47 CLT" name="setupReport" finished-at="2025-08-02T02:35:47 CLT" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method signature="testChrome()[pri:0, instance:com.pazstack.CrossBrowserTest@70e8f8e]" started-at="2025-08-02T02:35:47 CLT" name="testChrome" finished-at="2025-08-02T02:35:53 CLT" duration-ms="5551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testChrome -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:com.pazstack.CrossBrowserTest@70e8f8e]" started-at="2025-08-02T02:35:53 CLT" name="tearDownReport" finished-at="2025-08-02T02:35:53 CLT" duration-ms="353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- com.pazstack.CrossBrowserTest -->
+    </test> <!-- ChromeTest -->
+  </suite> <!-- CrossBrowserSuite -->
+</testng-results>
